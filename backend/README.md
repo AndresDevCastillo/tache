@@ -41,7 +41,7 @@ Respuesta:
   "ok": true,
   "delivered": true,
   "mode": "smtp",
-  "whatsappUrl": "https://wa.me/573013745541?text=..."
+  "whatsappUrl": "https://wa.me/573104539077?text=..."
 }
 ```
 
@@ -226,7 +226,7 @@ En el `ContactFormPro` ya hay una prop `apiEndpoint`. Pasarla así:
 
 ```astro
 <ContactFormPro
-  whatsappNumber="573013745541"
+  whatsappNumber="573104539077"
   apiEndpoint="https://api.tachetech.com/api/contact"
 />
 ```

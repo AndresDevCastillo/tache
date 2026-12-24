@@ -23,7 +23,7 @@ export class ContactService {
   async submit(dto: CreateContactDto): Promise<ContactResult> {
     const to = this.config.get<string>('MAIL_TO', 'contacto@tachetech.com');
     const whatsappNumber = this.config
-      .get<string>('WHATSAPP_NUMBER', '573013745541')
+      .get<string>('WHATSAPP_NUMBER', '573104539077')
       .replace(/\D/g, '');
 
     const subject = `Nuevo lead — ${dto.service} — ${dto.name}`;

@@ -11,7 +11,7 @@ export const GET: APIRoute = async () => {
 > Empresa de desarrollo de software en Montería, Córdoba, Colombia. Crea software a medida, páginas web, automatizaciones y bots con IA para empresas de Montería, Córdoba y toda Colombia.
 
 - Ubicación: Montería, Córdoba, Colombia. Atiende todo el país de forma remota.
-- Contacto: contacto@tachetech.com, WhatsApp +57 301 374 5541
+- Contacto: contacto@tachetech.com, WhatsApp +57 310 453 9077
 - Reconocimiento: ganadora del Programa Transformación Digital para MiPYMES, Cámara de Comercio de Montería (noviembre de 2024)
 - La primera asesoría es gratuita.
 

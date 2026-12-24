@@ -2,7 +2,7 @@ import { getPermalink, getBlogPermalink, getAsset } from './utils/permalinks';
 
 const PRIVACY_POLICY_URL = getPermalink('/privacidad');
 const TERMS_URL = getPermalink('/terminos');
-const WHATSAPP_URL = 'https://wa.link/3bqb4e';
+const WHATSAPP_URL = 'https://wa.me/573104539077?text=Hola%2C%20estoy%20interesado%20en%20los%20servicios%20que%20ofrece%20Tache%20Technology.%20%F0%9F%98%80';
 
 export const headerData = {
   links: [
@@ -59,8 +59,8 @@ export const footerData = {
   contact: {
     title: 'Contacto',
     email: 'contacto@tachetech.com',
-    phone: '+57 301 374 5541',
-    phoneHref: 'tel:+573013745541',
+    phone: '+57 310 453 9077',
+    phoneHref: 'tel:+573104539077',
     whatsapp: WHATSAPP_URL,
     location: 'Montería, Córdoba, Colombia',
   },
