@@ -28,6 +28,8 @@ Si tienes una hoja de cálculo para ventas, otra para inventario y otra para fac
 
 Un sistema a medida centraliza esa información: un registro en un lugar, visible para quien corresponde, sin copiar nada manualmente.
 
+Si tu problema principal es el inventario, aquí comparamos [Excel, un programa comercial y un sistema a medida](/blog/control-de-inventario-excel-o-sistema).
+
 ### 2. Hay procesos manuales repetitivos que consumen tiempo todos los días
 
 Si tu equipo hace lo mismo cada día (enviar el mismo correo, copiar datos de un formulario a una hoja, generar el mismo reporte), ese proceso es automatizable. La señal de que ya es urgente: cuando la persona que lo hace se va de vacaciones, todo se detiene.

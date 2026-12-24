@@ -75,6 +75,10 @@ export const servicios: Servicio[] = [
         texto: '¿Cuándo tu empresa necesita software a medida (y cuándo no)?',
         href: '/blog/cuando-tu-empresa-necesita-software-a-medida',
       },
+      {
+        texto: 'Control de inventario: ¿Excel, un programa comercial o un sistema a medida?',
+        href: '/blog/control-de-inventario-excel-o-sistema',
+      },
     ],
   },
   {
