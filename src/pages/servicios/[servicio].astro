@@ -1,0 +1,66 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import HeroPremium from '~/components/widgets/HeroPremium.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
+import CtaBanner from '~/components/widgets/CtaBanner.astro';
+import ContenidoServicio from '~/components/widgets/ContenidoServicio.astro';
+import { servicios, type Servicio } from '~/data/servicios';
+
+export const prerender = true;
+
+export const getStaticPaths = () => servicios.map((s) => ({ params: { servicio: s.slug }, props: { s } }));
+
+const { s } = Astro.props as { s: Servicio };
+const url = `https://tachetech.com/servicios/${s.slug}`;
+
+const metadata = { title: s.tituloSeo, description: s.descripcionSeo };
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${url}#service`,
+    name: s.nombre,
+    serviceType: s.nombre,
+    description: s.resumen,
+    url,
+    provider: { '@id': 'https://tachetech.com/#organization' },
+    areaServed: [
+      { '@type': 'City', name: 'Montería' },
+      { '@type': 'State', name: 'Córdoba' },
+      { '@type': 'Country', name: 'Colombia' },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: s.faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://tachetech.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Servicios', item: 'https://tachetech.com/servicios' },
+      { '@type': 'ListItem', position: 3, name: s.nombre, item: url },
+    ],
+  },
+];
+
+const enlaces = [
+  ...(s.articulos ?? []),
+  ...servicios.filter((o) => o.slug !== s.slug).map((o) => ({ texto: o.nombre, href: `/servicios/${o.slug}` })),
+  { texto: 'Desarrollo de software en Montería y Córdoba', href: '/desarrollo-de-software-monteria' },
+];
+---
+
+<Layout metadata={metadata} schemas={schemas}>
+  <HeroPremium eyebrow={s.nombre} title={s.h1} subtitle={s.resumen} showCtas={false} />
+  <ContenidoServicio secciones={s.secciones} enlaces={enlaces} />
+  <FAQs items={s.faqs} />
+  <CtaBanner />
+</Layout>

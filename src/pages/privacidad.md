@@ -68,10 +68,14 @@ Estas políticas se aplican a todos los empleados y contratistas de Tache Techno
 
 El incumplimiento de estas políticas puede resultar en acción disciplinaria, hasta e incluyendo la terminación del empleo o contrato.
 
+## Medición de visitas
+
+Medimos las visitas a este sitio con Umami, una herramienta alojada en nuestro propio servidor. No usa cookies ni crea perfiles publicitarios. Registra datos agregados como la página visitada, el sitio de origen, el país y el tipo de dispositivo.
+
 ## Modificaciones
 
 Estas políticas pueden ser modificadas en cualquier momento para mejorar la seguridad o para reflejar cambios en la legislación.
 
 ## Contacto
 
-Si tiene preguntas o preocupaciones acerca de estas políticas de seguridad, por favor contacte al equipo de seguridad en `contacto@tachtech.com` .
+Si tiene preguntas o preocupaciones acerca de estas políticas de seguridad, por favor contacte al equipo de seguridad en `contacto@tachetech.com` .

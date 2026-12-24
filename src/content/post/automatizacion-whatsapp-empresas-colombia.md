@@ -11,7 +11,7 @@ tags:
   - atención al cliente
 author: Tache Technology
 metadata:
-  title: 'Automatización con WhatsApp para empresas en Colombia | Tache Technology'
+  title: 'Automatización con WhatsApp para empresas en Colombia'
   description: 'Aprende cómo los bots de WhatsApp ayudan a empresas colombianas a atender clientes 24/7, reducir tiempos de respuesta y crecer sin aumentar el equipo.'
 ---
 

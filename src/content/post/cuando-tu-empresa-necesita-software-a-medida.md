@@ -10,7 +10,7 @@ tags:
   - gestión empresarial
 author: Tache Technology
 metadata:
-  title: '¿Cuándo necesita tu empresa software a medida? | Tache Technology'
+  title: '¿Cuándo necesita tu empresa software a medida?'
   description: 'Señales claras para saber si tu empresa ya necesita un sistema propio o si puedes seguir con herramientas genéricas. Guía práctica para empresas en Colombia.'
 ---
 

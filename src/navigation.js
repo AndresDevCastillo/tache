@@ -31,16 +31,17 @@ export const footerData = {
     {
       title: 'Servicios',
       links: [
-        { text: 'Software a medida', href: getPermalink('/servicios#catalogo') },
-        { text: 'Páginas web', href: getPermalink('/servicios#catalogo') },
-        { text: 'Automatización', href: getPermalink('/servicios#catalogo') },
-        { text: 'IA y bots', href: getPermalink('/servicios#catalogo') },
+        { text: 'Software a medida', href: getPermalink('/servicios/software-a-medida') },
+        { text: 'Páginas web', href: getPermalink('/servicios/paginas-web') },
+        { text: 'Automatización', href: getPermalink('/servicios/automatizacion-de-procesos') },
+        { text: 'IA y bots', href: getPermalink('/servicios/bots-con-ia') },
         { text: 'Cloud y servidores', href: getPermalink('/servicios#catalogo') },
       ],
     },
     {
       title: 'Empresa',
       links: [
+        { text: 'Software en Montería', href: getPermalink('/desarrollo-de-software-monteria') },
         { text: 'Nosotros', href: getPermalink('/nosotros') },
         { text: 'Proyectos', href: getPermalink('/proyectos') },
         { text: 'Blog', href: getBlogPermalink() },

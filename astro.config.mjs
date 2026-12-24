@@ -31,7 +31,7 @@ export default defineConfig({
     tailwind({
       applyBaseStyles: false,
     }),
-    sitemap({ filter: (page) => !page.includes('/docs') }),
+    sitemap({ filter: (page) => !page.includes('/docs') && !page.includes('/tag/') }),
     mdx(),
     icon({
       include: {

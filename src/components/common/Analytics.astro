@@ -1,7 +1,22 @@
 ---
 import { GoogleAnalytics } from '@astrolib/analytics';
 import { ANALYTICS } from 'astrowind:config';
+
+// Umami propio (visitas.tachetech.com), sin cookies. /docs es una página de clase para menores: no se mide.
+const medir = import.meta.env.PROD && !Astro.url.pathname.startsWith('/docs');
 ---
+
+{
+  medir && (
+    <script
+      is:inline
+      defer
+      src="https://visitas.tachetech.com/script.js"
+      data-website-id="9a7e074e-c54b-4a16-ad24-38ad3cec7c30"
+      data-domains="tachetech.com,www.tachetech.com"
+    />
+  )
+}
 
 {
   ANALYTICS?.vendors?.googleAnalytics?.id ? (

@@ -10,7 +10,7 @@ tags:
   - Montería
 author: Tache Technology
 metadata:
-  title: '¿Cuánto cuesta una página web para empresa en Colombia? | Tache Technology'
+  title: '¿Cuánto cuesta una página web para empresa en Colombia?'
   description: 'Guía completa con precios reales de páginas web en Colombia 2025. Tipos de sitios, factores de costo y cómo elegir el proveedor correcto para tu empresa.'
 ---
 

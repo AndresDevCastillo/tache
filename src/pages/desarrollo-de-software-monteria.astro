@@ -1,0 +1,136 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import HeroPremium from '~/components/widgets/HeroPremium.astro';
+import ServicesGrid from '~/components/widgets/ServicesGrid.astro';
+import ContenidoServicio from '~/components/widgets/ContenidoServicio.astro';
+import SocialProof from '~/components/widgets/SocialProof.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
+import CtaBanner from '~/components/widgets/CtaBanner.astro';
+import { servicios } from '~/data/servicios';
+
+const url = 'https://tachetech.com/desarrollo-de-software-monteria';
+const resumen =
+  'Tache Technology es una empresa de desarrollo de software en Montería, Córdoba. Creamos software a medida, páginas web, automatizaciones y bots con IA para empresas del departamento y de toda Colombia.';
+
+const metadata = {
+  title: 'Desarrollo de software en Montería y Córdoba',
+  description:
+    'Empresa de desarrollo de software en Montería, Córdoba: software a medida, páginas web, automatización y bots con IA. Pide tu asesoría inicial gratis.',
+};
+
+const secciones = [
+  {
+    titulo: '¿Por qué trabajar con una empresa de software de Montería?',
+    parrafos: [
+      'La ventaja de un equipo local es la cercanía: hablamos con quien usa el sistema todos los días y entendemos cómo se vende y se atiende en la región. También trabajamos por reuniones virtuales, así que tu empresa puede estar en Montería, en otro municipio de Córdoba o en cualquier ciudad de Colombia.',
+    ],
+  },
+  {
+    titulo: 'Problemas que resolvemos',
+    lista: [
+      'Comercios que reciben pedidos dispersos por WhatsApp y pierden ventas.',
+      'Negocios que llevan el inventario en hojas de cálculo que no cuadran.',
+      'Centros de salud que agendan citas a mano.',
+      'Empresas de entregas que no saben en qué estado va cada pedido.',
+      'Inmobiliarias sin un catálogo en línea con filtros.',
+    ],
+  },
+  {
+    titulo: '¿Cuánto cuesta desarrollar software en Montería?',
+    parrafos: [
+      'Estos son rangos de referencia para Colombia en pesos. El precio final sale de una propuesta escrita, después de entender el alcance.',
+    ],
+    lista: [
+      'Sitio web institucional: de $800.000 a $4.000.000 COP.',
+      'Tienda en línea: de $3.000.000 a $12.000.000 COP.',
+      'Plataforma o aplicación web a medida: de $5.000.000 a más de $20.000.000 COP.',
+    ],
+  },
+  {
+    titulo: 'Cómo trabajamos',
+    lista: [
+      'Descubrimiento: entendemos tu negocio y el problema.',
+      'Diseño y plan: definimos alcance, tiempos y tecnologías en una propuesta clara.',
+      'Desarrollo: mostramos avances y validamos cada semana.',
+      'Lanzamiento: probamos, publicamos y capacitamos a tu equipo.',
+      'Soporte: seguimos contigo con mantenimiento y mejoras.',
+    ],
+  },
+];
+
+const faqs = [
+  {
+    question: '¿Qué empresa hace desarrollo de software en Montería?',
+    answer:
+      'Tache Technology desarrolla software a medida, páginas web, automatizaciones y bots con IA desde Montería, Córdoba. Puedes escribir a contacto@tachetech.com o al WhatsApp +57 301 374 5541.',
+  },
+  {
+    question: '¿Atienden otros municipios de Córdoba?',
+    answer:
+      'Sí. Atendemos empresas de todo el departamento de Córdoba y del resto de Colombia mediante reuniones virtuales y acompañamiento remoto.',
+  },
+  {
+    question: '¿Tienen algún reconocimiento?',
+    answer:
+      'Sí. Fuimos ganadores del Programa Transformación Digital para MiPYMES de la Cámara de Comercio de Montería en noviembre de 2024.',
+  },
+  {
+    question: '¿La primera asesoría tiene costo?',
+    answer: 'No. La primera conversación es gratuita, dura unos 30 minutos y no te compromete a contratar.',
+  },
+];
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': url,
+    url,
+    name: metadata.title,
+    description: resumen,
+    inLanguage: 'es-CO',
+    about: { '@id': 'https://tachetech.com/#localbusiness' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://tachetech.com/' },
+      { '@type': 'ListItem', position: 2, name: metadata.title, item: url },
+    ],
+  },
+];
+---
+
+<Layout metadata={metadata} schemas={schemas}>
+  <HeroPremium
+    eyebrow="Montería · Córdoba · Colombia"
+    title='Desarrollo de software en <span class="text-[#1d0cdf]">Montería y Córdoba</span>'
+    subtitle={resumen}
+    showCtas={false}
+  />
+  <ServicesGrid
+    title="Qué desarrollamos"
+    subtitle="Elige el servicio que más se parece a lo que necesitas."
+    items={servicios.map((s) => ({
+      icon: s.icon,
+      title: s.nombre,
+      description: s.descripcionSeo.replace(' Asesoría inicial gratis.', ''),
+      href: `/servicios/${s.slug}`,
+    }))}
+    fourCols={true}
+  />
+  <ContenidoServicio secciones={secciones} />
+  <SocialProof />
+  <FAQs items={faqs} />
+  <CtaBanner />
+</Layout>
