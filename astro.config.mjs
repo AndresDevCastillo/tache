@@ -27,6 +27,9 @@ const whenExternalScripts = (items = []) =>
 export default defineConfig({
   output: 'static',
 
+  // Genera /pagina.html: Cloudflare Pages la sirve en /pagina sin redirigir, igual que la canónica y el sitemap.
+  build: { format: 'file' },
+
   integrations: [
     tailwind({
       applyBaseStyles: false,
